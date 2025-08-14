@@ -1,12 +1,15 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { PropertyList } from './property/property-list/property-list';
+import { PropertyCard } from './property/property-card/property-card';
+import { NavBar } from './property/nav-bar/nav-bar';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [PropertyCard,PropertyList,NavBar],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
   protected title = 'property-management-system';
 }
+
